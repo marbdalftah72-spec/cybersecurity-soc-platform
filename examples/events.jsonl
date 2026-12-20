@@ -1,0 +1,26 @@
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 1"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 2"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 3"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 4"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 5"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 6"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 7"}
+{"source": "identity", "event_type": "login", "outcome": "failure", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Failed login attempt 8"}
+{"source": "identity", "event_type": "login", "outcome": "success", "src_ip": "203.0.113.77", "dst_ip": "10.0.0.10", "username": "admin", "hostname": "vpn-gateway", "message": "Login succeeded after failures"}
+{"source": "endpoint", "event_type": "process", "src_ip": "10.0.0.25", "hostname": "ws-014", "username": "admin", "process": "powershell.exe -enc aGVsbG8=", "file_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "message": "Encoded PowerShell launched"}
+{"source": "identity", "event_type": "privilege_escalation", "outcome": "success", "src_ip": "10.0.0.25", "hostname": "ws-014", "username": "admin", "message": "Account added to domain admins"}
+{"source": "proxy", "event_type": "network", "outcome": "success", "src_ip": "10.0.0.25", "dst_ip": "198.51.100.9", "domain": "files.example.net", "bytes_out": 120000000, "hostname": "ws-014", "username": "admin", "message": "Large outbound upload"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 20, "message": "Connection refused on port 20"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 21, "message": "Connection refused on port 21"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 22, "message": "Connection refused on port 22"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 23, "message": "Connection refused on port 23"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 24, "message": "Connection refused on port 24"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 25, "message": "Connection refused on port 25"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 26, "message": "Connection refused on port 26"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 27, "message": "Connection refused on port 27"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 28, "message": "Connection refused on port 28"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 29, "message": "Connection refused on port 29"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 30, "message": "Connection refused on port 30"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 31, "message": "Connection refused on port 31"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 32, "message": "Connection refused on port 32"}
+{"source": "firewall", "event_type": "connection", "outcome": "failure", "src_ip": "203.0.113.99", "dst_ip": "10.0.0.10", "dst_port": 33, "message": "Connection refused on port 33"}
